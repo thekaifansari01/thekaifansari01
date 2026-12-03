@@ -1,0 +1,85 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3f3f46" />
+      <stop offset="50%" stop-color="#27272a" />
+      <stop offset="100%" stop-color="#18181b" />
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="60%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bottomGlow" cx="80%" cy="100%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="600" y1="95" x2="600" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#a1a1aa" />
+    </linearGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.12" />
+    </pattern>
+    <radialGradient id="maskGrad" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="300" fill="url(#maskGrad)" />
+    </mask>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="298" rx="16" />
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulseRing {
+        0% { opacity: 0.75; transform: scale(1); }
+        70% { opacity: 0; transform: scale(2.4); }
+        100% { opacity: 0; transform: scale(2.4); }
+      }
+      @keyframes fadeUp {
+        0% { opacity: 0; transform: translateY(6px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      .pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseRing 2.4s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+      }
+      .fade {
+        animation: fadeUp 0.8s ease-out forwards;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="300" fill="#09090b" />
+    <rect width="1200" height="300" fill="url(#dotGrid)" mask="url(#gridMask)" />
+    <ellipse cx="600" cy="0" rx="520" ry="190" fill="url(#topGlow)" />
+    <ellipse cx="960" cy="300" rx="380" ry="150" fill="url(#bottomGlow)" />
+
+    <g class="fade">
+      <rect x="36" y="26" width="232" height="28" rx="14" fill="#18181b" fill-opacity="0.85" stroke="#27272a" stroke-width="1" />
+      <circle cx="54" cy="40" r="3.5" fill="#10b981" class="pulse" />
+      <circle cx="54" cy="40" r="3.5" fill="#10b981" />
+      <text x="68" y="44" fill="#e4e4e7" font-size="11" font-weight="500" letter-spacing="1.4" class="mono">AUTONOMOUS AI SYSTEMS</text>
+
+      <text x="1164" y="44" text-anchor="end" fill="#71717a" font-size="12" letter-spacing="0.5" class="mono">@thekaifansari01</text>
+
+      <text x="600" y="150" text-anchor="middle" fill="url(#titleGrad)" font-size="64" font-weight="700" letter-spacing="-2" class="sans">Kaif Ansari</text>
+
+      <text x="600" y="194" text-anchor="middle" fill="#a1a1aa" font-size="18" font-weight="400" letter-spacing="0.3" class="sans">
+        AI Systems<tspan fill="#38bdf8">  ·  </tspan>Autonomous Agents<tspan fill="#38bdf8">  ·  </tspan>Zero-Bloat Engineering
+      </text>
+
+      <line x1="36" y1="244" x2="1164" y2="244" stroke="#27272a" stroke-width="1" />
+
+      <text x="36" y="274" fill="#52525b" font-size="11" letter-spacing="1.6" class="mono">FIRST-PRINCIPLES ARCHITECTURE</text>
+      <text x="1164" y="274" text-anchor="end" fill="#52525b" font-size="11" letter-spacing="1.4" class="mono">PYTHON  /  MULTI-LLM  /  OS AUTOMATION  /  VANILLA JS</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="298" rx="16" stroke="url(#borderGrad)" stroke-width="1.5" />
+</svg>
