@@ -333,7 +333,7 @@
     <rect x="122" y="512" width="88" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
     <text x="166" y="529" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">JavaScript</text>
     <rect x="216" y="512" width="70" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="251" y="529" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">C++</text>
+    <text x="251" y="529" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Rust</text>
 
     <rect x="46" y="546" width="86" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
     <text x="89" y="563" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">TypeScript</text>
