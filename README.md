@@ -19,16 +19,3 @@
 </p>
 
 </div>
-
-```python
-class KaifAnsari:
-    focus = "AI Systems & Autonomous Agents"
-    building = [
-        "Autonomous OS & Stealth Browser Runtimes",
-        "Multi-LLM Semantic Routing & Auto-Failover",
-        "Hybrid RAG & Tiered Episodic Graph Memory",
-        "Zero-Dependency Native Web Infrastructure",
-    ]
-    stack = ("Python", "JavaScript", "C++", "FastAPI", "Playwright", "Win32")
-    principles = "First-principles engineering. Zero framework bloat."
-    site = "[https://kaifansari.me](https://kaifansari.me)"
