@@ -1,6 +1,6 @@
-<svg width="880" height="580" viewBox="0 0 880 580" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="880" height="620" viewBox="0 0 880 620" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="outerBorder" x1="0" y1="0" x2="880" y2="580" gradientUnits="userSpaceOnUse">
+    <linearGradient id="outerBorder" x1="0" y1="0" x2="880" y2="620" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#52525b" />
       <stop offset="45%" stop-color="#27272a" />
       <stop offset="100%" stop-color="#18181b" />
@@ -10,12 +10,12 @@
       <stop offset="100%" stop-color="#27272a" stop-opacity="0.4" />
     </linearGradient>
     <radialGradient id="topGlow" cx="50%" cy="0%" r="60%" fx="50%" fy="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26" />
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25" />
       <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.06" />
       <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="bottomGlow" cx="85%" cy="100%" r="55%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.2" />
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18" />
       <stop offset="55%" stop-color="#6366f1" stop-opacity="0.04" />
       <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
     </radialGradient>
@@ -34,12 +34,17 @@
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
     <mask id="waveMask">
-      <rect x="0" y="0" width="880" height="186" fill="url(#waveFade)" />
+      <rect x="0" y="0" width="880" height="174" fill="url(#waveFade)" />
     </mask>
-    <linearGradient id="titleGrad" x1="440" y1="74" x2="440" y2="132" gradientUnits="userSpaceOnUse">
+    <linearGradient id="titleGrad" x1="440" y1="68" x2="440" y2="124" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff" />
       <stop offset="65%" stop-color="#f4f4f5" />
       <stop offset="100%" stop-color="#a1a1aa" />
+    </linearGradient>
+    <linearGradient id="titleUnderline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
     </linearGradient>
     <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
@@ -69,21 +74,21 @@
     <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="0.9" fill="#ffffff" fill-opacity="0.14" />
     </pattern>
-    <radialGradient id="maskGrad" cx="50%" cy="22%" r="58%">
+    <radialGradient id="maskGrad" cx="50%" cy="20%" r="60%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </radialGradient>
     <mask id="gridMask">
-      <rect width="880" height="580" fill="url(#maskGrad)" />
+      <rect width="880" height="620" fill="url(#maskGrad)" />
     </mask>
     <clipPath id="outerClip">
-      <rect x="1" y="1" width="878" height="578" rx="18" />
+      <rect x="1" y="1" width="878" height="618" rx="18" />
     </clipPath>
     <clipPath id="heroClip">
-      <rect x="1" y="1" width="878" height="185" />
+      <rect x="1" y="1" width="878" height="173" />
     </clipPath>
     <clipPath id="dividerClip">
-      <rect x="28" y="185" width="824" height="3" />
+      <rect x="28" y="241" width="824" height="3" />
     </clipPath>
     <clipPath id="ctaClip">
       <rect x="686" y="24" width="166" height="28" rx="14" />
@@ -95,37 +100,37 @@
   </defs>
 
   <g clip-path="url(#outerClip)">
-    <rect width="880" height="580" fill="#09090b" />
-    <rect width="880" height="580" fill="url(#dotGrid)" mask="url(#gridMask)" />
+    <rect width="880" height="620" fill="#09090b" />
+    <rect width="880" height="620" fill="url(#dotGrid)" mask="url(#gridMask)" />
 
-    <ellipse cx="440" cy="0" rx="460" ry="210" fill="url(#topGlow)">
+    <ellipse cx="440" cy="0" rx="460" ry="205" fill="url(#topGlow)">
       <animate attributeName="cx" values="380;500;380" dur="9s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0.75;1;0.75" dur="6s" repeatCount="indefinite" />
     </ellipse>
-    <ellipse cx="740" cy="580" rx="400" ry="230" fill="url(#bottomGlow)">
+    <ellipse cx="740" cy="620" rx="400" ry="230" fill="url(#bottomGlow)">
       <animate attributeName="cx" values="780;640;780" dur="11s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0.7;1;0.7" dur="7s" repeatCount="indefinite" />
     </ellipse>
 
     <g clip-path="url(#heroClip)" mask="url(#waveMask)">
       <g>
-        <path d="M 0 144 Q 110 108, 220 144 T 440 144 T 660 144 T 880 144 T 1100 144 T 1320 144 L 1320 190 L 0 190 Z" fill="url(#waveFill1)" />
-        <path d="M 0 144 Q 110 108, 220 144 T 440 144 T 660 144 T 880 144 T 1100 144 T 1320 144" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1.3" fill="none" />
+        <path d="M 0 134 Q 110 98, 220 134 T 440 134 T 660 134 T 880 134 T 1100 134 T 1320 134 L 1320 180 L 0 180 Z" fill="url(#waveFill1)" />
+        <path d="M 0 134 Q 110 98, 220 134 T 440 134 T 660 134 T 880 134 T 1100 134 T 1320 134" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1.3" fill="none" />
         <animateTransform attributeName="transform" type="translate" from="0 0" to="-440 0" dur="7.5s" repeatCount="indefinite" />
       </g>
       <g>
-        <path d="M 0 156 Q 110 186, 220 156 T 440 156 T 660 156 T 880 156 T 1100 156 T 1320 156 L 1320 190 L 0 190 Z" fill="url(#waveFill2)" />
-        <path d="M 0 156 Q 110 186, 220 156 T 440 156 T 660 156 T 880 156 T 1100 156 T 1320 156" stroke="#818cf8" stroke-opacity="0.32" stroke-width="1.2" fill="none" />
+        <path d="M 0 146 Q 110 174, 220 146 T 440 146 T 660 146 T 880 146 T 1100 146 T 1320 146 L 1320 180 L 0 180 Z" fill="url(#waveFill2)" />
+        <path d="M 0 146 Q 110 174, 220 146 T 440 146 T 660 146 T 880 146 T 1100 146 T 1320 146" stroke="#818cf8" stroke-opacity="0.32" stroke-width="1.2" fill="none" />
         <animateTransform attributeName="transform" type="translate" from="-440 0" to="0 0" dur="10.5s" repeatCount="indefinite" />
       </g>
     </g>
 
-    <path d="M 28 118 C 120 118, 150 74, 240 74" stroke="#27272a" stroke-opacity="0.6" stroke-width="1" fill="none" />
-    <path d="M 28 118 C 120 118, 150 74, 240 74" stroke="url(#traceCyan)" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="56 340" fill="none">
+    <path d="M 28 112 C 118 112, 148 72, 236 72" stroke="#27272a" stroke-opacity="0.6" stroke-width="1" fill="none" />
+    <path d="M 28 112 C 118 112, 148 72, 236 72" stroke="url(#traceCyan)" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="56 340" fill="none">
       <animate attributeName="stroke-dashoffset" from="396" to="0" dur="3.6s" repeatCount="indefinite" />
     </path>
-    <path d="M 852 118 C 760 118, 730 74, 640 74" stroke="#27272a" stroke-opacity="0.6" stroke-width="1" fill="none" />
-    <path d="M 852 118 C 760 118, 730 74, 640 74" stroke="url(#traceIndigo)" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="56 340" fill="none">
+    <path d="M 852 112 C 762 112, 732 72, 644 72" stroke="#27272a" stroke-opacity="0.6" stroke-width="1" fill="none" />
+    <path d="M 852 112 C 762 112, 732 72, 644 72" stroke="url(#traceIndigo)" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="56 340" fill="none">
       <animate attributeName="stroke-dashoffset" from="396" to="0" dur="3.6s" repeatCount="indefinite" />
     </path>
 
@@ -133,13 +138,23 @@
       <animate attributeName="x" from="-260" to="920" dur="5.8s" repeatCount="indefinite" />
     </rect>
 
+    <g stroke="#3f3f46" stroke-width="1" stroke-opacity="0.7">
+      <path d="M 10 14 H 18 M 14 10 V 18" />
+      <path d="M 862 14 H 870 M 866 10 V 18" />
+      <path d="M 10 606 H 18 M 14 602 V 610" />
+      <path d="M 862 606 H 870 M 866 602 V 610" />
+    </g>
+
     <rect x="28" y="24" width="224" height="28" rx="14" fill="#18181b" fill-opacity="0.92" stroke="#27272a" stroke-width="1" />
     <circle cx="46" cy="38" r="3.5" fill="#10b981">
       <animate attributeName="r" values="3.5;9.5;9.5" keyTimes="0;0.72;1" dur="2.2s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0.85;0;0" keyTimes="0;0.72;1" dur="2.2s" repeatCount="indefinite" />
     </circle>
     <circle cx="46" cy="38" r="3.5" fill="#10b981" />
-    <text x="60" y="42" fill="#e4e4e7" font-size="10.5" font-weight="500" letter-spacing="1.2" class="mono">AUTONOMOUS AI SYSTEMS</text>
+    <text x="60" y="42" fill="#e4e4e7" font-size="10.2" font-weight="500" letter-spacing="1.2" class="mono">AUTONOMOUS AI SYSTEMS</text>
+
+    <rect x="358" y="27" width="164" height="22" rx="11" fill="#111114" fill-opacity="0.9" stroke="#27272a" stroke-width="1" />
+    <text x="440" y="41.5" text-anchor="middle" fill="#71717a" font-size="9.5" letter-spacing="1.3" class="mono">SYS // FIRST-PRINCIPLES</text>
 
     <rect x="686" y="24" width="166" height="28" rx="14" fill="#f4f4f5" />
     <g clip-path="url(#ctaClip)">
@@ -155,154 +170,210 @@
       </g>
     </g>
 
-    <text x="440" y="122" text-anchor="middle" fill="url(#titleGrad)" font-size="54" font-weight="800" letter-spacing="-2" class="sans">Kaif Ansari</text>
-
-    <text x="440" y="156" text-anchor="middle" fill="#a1a1aa" font-size="15.5" font-weight="400" letter-spacing="0.15" class="sans">
+    <text x="440" y="114" text-anchor="middle" fill="url(#titleGrad)" font-size="52" font-weight="800" letter-spacing="-2" class="sans">Kaif Ansari</text>
+    <rect x="380" y="124" width="120" height="2" rx="1" fill="url(#titleUnderline)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" repeatCount="indefinite" />
+    </rect>
+    <text x="440" y="150" text-anchor="middle" fill="#a1a1aa" font-size="14.8" font-weight="400" letter-spacing="0.15" class="sans">
       AI Systems Engineer<tspan fill="#38bdf8">  ·  </tspan>Autonomous Agents<tspan fill="#38bdf8">  ·  </tspan>Zero-Bloat Architecture
     </text>
 
-    <line x1="28" y1="186" x2="852" y2="186" stroke="#27272a" stroke-width="1" />
+    <rect x="28" y="174" width="824" height="54" rx="12" fill="#0e0e11" fill-opacity="0.96" stroke="url(#cardBorder)" stroke-width="1" />
+
+    <line x1="206" y1="201" x2="254" y2="201" stroke="#27272a" stroke-width="1.2" stroke-dasharray="3 3" />
+    <circle cx="208" cy="201" r="2.6" fill="#38bdf8">
+      <animate attributeName="cx" values="208;252;252" keyTimes="0;0.65;1" dur="2.1s" begin="0s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.55;0.7" dur="2.1s" begin="0s" repeatCount="indefinite" />
+    </circle>
+
+    <line x1="416" y1="201" x2="464" y2="201" stroke="#27272a" stroke-width="1.2" stroke-dasharray="3 3" />
+    <circle cx="418" cy="201" r="2.6" fill="#818cf8">
+      <animate attributeName="cx" values="418;462;462" keyTimes="0;0.65;1" dur="2.1s" begin="0.7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.55;0.7" dur="2.1s" begin="0.7s" repeatCount="indefinite" />
+    </circle>
+
+    <line x1="626" y1="201" x2="674" y2="201" stroke="#27272a" stroke-width="1.2" stroke-dasharray="3 3" />
+    <circle cx="628" cy="201" r="2.6" fill="#34d399">
+      <animate attributeName="cx" values="628;672;672" keyTimes="0;0.65;1" dur="2.1s" begin="1.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.55;0.7" dur="2.1s" begin="1.4s" repeatCount="indefinite" />
+    </circle>
+
+    <rect x="44" y="184" width="162" height="34" rx="8" fill="#16161a" stroke="#27272a" stroke-width="1" />
+    <circle cx="57" cy="195" r="2.5" fill="#38bdf8" />
+    <text x="66" y="198" fill="#e4e4e7" font-size="9.5" font-weight="600" letter-spacing="1" class="mono">01 · PERCEPTION</text>
+    <text x="57" y="211" fill="#71717a" font-size="9.5" class="mono">Voice · Vision · DOM</text>
+
+    <rect x="254" y="184" width="162" height="34" rx="8" fill="#16161a" stroke="#27272a" stroke-width="1" />
+    <circle cx="267" cy="195" r="2.5" fill="#818cf8" />
+    <text x="276" y="198" fill="#e4e4e7" font-size="9.5" font-weight="600" letter-spacing="1" class="mono">02 · ROUTING</text>
+    <text x="267" y="211" fill="#71717a" font-size="9.5" class="mono">Multi-LLM Failover</text>
+
+    <rect x="464" y="184" width="162" height="34" rx="8" fill="#16161a" stroke="#27272a" stroke-width="1" />
+    <circle cx="477" cy="195" r="2.5" fill="#c084fc" />
+    <text x="486" y="198" fill="#e4e4e7" font-size="9.5" font-weight="600" letter-spacing="1" class="mono">03 · COGNITION</text>
+    <text x="477" y="211" fill="#71717a" font-size="9.5" class="mono">ReAct + Hybrid RAG</text>
+
+    <rect x="674" y="184" width="162" height="34" rx="8" fill="#16161a" stroke="#27272a" stroke-width="1" />
+    <circle cx="687" cy="195" r="2.5" fill="#34d399" />
+    <text x="696" y="198" fill="#e4e4e7" font-size="9.5" font-weight="600" letter-spacing="1" class="mono">04 · EXECUTION</text>
+    <text x="687" y="211" fill="#71717a" font-size="9.5" class="mono">OS · Browser · Cloud</text>
+
+    <line x1="28" y1="242" x2="852" y2="242" stroke="#27272a" stroke-width="1" />
     <g clip-path="url(#dividerClip)">
-      <rect x="-200" y="185" width="200" height="2" fill="url(#beamGrad)">
+      <rect x="-200" y="241" width="200" height="2" fill="url(#beamGrad)">
         <animate attributeName="x" from="-200" to="880" dur="4.2s" repeatCount="indefinite" />
       </rect>
     </g>
 
-    <rect x="28" y="204" width="404" height="184" rx="12" fill="#111114" fill-opacity="0.95" stroke="url(#cardBorder)" stroke-width="1" />
-    <circle cx="46" cy="221" r="3.5" fill="#3f3f46" />
-    <circle cx="58" cy="221" r="3.5" fill="#3f3f46" />
-    <circle cx="70" cy="221" r="3.5" fill="#3f3f46" />
-    <text x="86" y="225" fill="#a1a1aa" font-size="11.5" letter-spacing="0.3" class="mono">kaif_ansari.py</text>
-    <text x="414" y="225" text-anchor="end" fill="#52525b" font-size="10" letter-spacing="1.1" class="mono">PYTHON</text>
-    <line x1="28" y1="238" x2="432" y2="238" stroke="#1f1f23" stroke-width="1" />
+    <rect x="28" y="256" width="404" height="204" rx="12" fill="#111114" fill-opacity="0.95" stroke="url(#cardBorder)" stroke-width="1" />
+    <circle cx="46" cy="273" r="3.5" fill="#3f3f46" />
+    <circle cx="58" cy="273" r="3.5" fill="#3f3f46" />
+    <circle cx="70" cy="273" r="3.5" fill="#3f3f46" />
+    <rect x="84" y="263" width="114" height="20" rx="5" fill="#18181b" stroke="#27272a" stroke-width="0.8" />
+    <text x="141" y="276.5" text-anchor="middle" fill="#e4e4e7" font-size="10.8" letter-spacing="0.2" class="mono">kaif_ansari.py</text>
+    <text x="414" y="276.5" text-anchor="end" fill="#52525b" font-size="9.5" letter-spacing="1" class="mono">UTF-8 · PY 3.12</text>
+    <line x1="28" y1="290" x2="432" y2="290" stroke="#1f1f23" stroke-width="1" />
 
-    <rect x="29" y="356" width="402" height="22" fill="#38bdf8" fill-opacity="0.06" />
+    <rect x="29" y="424" width="402" height="22" fill="#38bdf8" fill-opacity="0.07" />
 
-    <text x="42" y="261" fill="#3f3f46" font-size="10.5" class="mono">01</text>
-    <text x="64" y="261" font-size="11.8" class="mono">
+    <text x="42" y="312" fill="#3f3f46" font-size="10.2" class="mono">01</text>
+    <text x="64" y="312" font-size="11.5" class="mono">
       <tspan fill="#c084fc">class</tspan> <tspan fill="#38bdf8" font-weight="600">KaifAnsari</tspan><tspan fill="#71717a">:</tspan>
     </text>
 
-    <text x="42" y="283" fill="#3f3f46" font-size="10.5" class="mono">02</text>
-    <text x="76" y="283" font-size="11.8" class="mono">
-      <tspan fill="#a1a1aa">focus</tspan>  <tspan fill="#71717a">=</tspan> <tspan fill="#34d399">"Autonomous AI &amp; Systems"</tspan>
+    <text x="42" y="333" fill="#3f3f46" font-size="10.2" class="mono">02</text>
+    <text x="74" y="333" font-size="11.5" class="mono">
+      <tspan fill="#a1a1aa">role</tspan>   <tspan fill="#71717a">=</tspan> <tspan fill="#34d399">"AI Systems Engineer"</tspan>
     </text>
 
-    <text x="42" y="305" fill="#3f3f46" font-size="10.5" class="mono">03</text>
-    <text x="76" y="305" font-size="11.8" class="mono">
+    <text x="42" y="354" fill="#3f3f46" font-size="10.2" class="mono">03</text>
+    <text x="74" y="354" font-size="11.5" class="mono">
       <tspan fill="#a1a1aa">builds</tspan> <tspan fill="#71717a">=</tspan> <tspan fill="#e4e4e7">[</tspan><tspan fill="#34d399">"OS Agents"</tspan><tspan fill="#71717a">,</tspan> <tspan fill="#34d399">"Browser AI"</tspan><tspan fill="#71717a">,</tspan>
     </text>
 
-    <text x="42" y="327" fill="#3f3f46" font-size="10.5" class="mono">04</text>
-    <text x="148" y="327" font-size="11.8" class="mono">
+    <text x="42" y="375" fill="#3f3f46" font-size="10.2" class="mono">04</text>
+    <text x="144" y="375" font-size="11.5" class="mono">
       <tspan fill="#34d399">"Hybrid RAG"</tspan><tspan fill="#71717a">,</tspan> <tspan fill="#34d399">"Native Web"</tspan><tspan fill="#e4e4e7">]</tspan>
     </text>
 
-    <text x="42" y="349" fill="#3f3f46" font-size="10.5" class="mono">05</text>
-    <text x="76" y="349" font-size="11.8" class="mono">
+    <text x="42" y="396" fill="#3f3f46" font-size="10.2" class="mono">05</text>
+    <text x="74" y="396" font-size="11.5" class="mono">
+      <tspan fill="#a1a1aa">memory</tspan> <tspan fill="#71717a">=</tspan> <tspan fill="#34d399">"Episodic Graph + Vector"</tspan>
+    </text>
+
+    <text x="42" y="417" fill="#3f3f46" font-size="10.2" class="mono">06</text>
+    <text x="74" y="417" font-size="11.5" class="mono">
       <tspan fill="#a1a1aa">ethos</tspan>  <tspan fill="#71717a">=</tspan> <tspan fill="#34d399">"First-principles. No bloat."</tspan>
     </text>
 
-    <text x="42" y="371" fill="#38bdf8" font-size="10.5" class="mono">06</text>
-    <text x="76" y="371" font-size="11.8" class="mono">
+    <text x="42" y="438" fill="#38bdf8" font-size="10.2" class="mono">07</text>
+    <text x="74" y="438" font-size="11.5" class="mono">
       <tspan fill="#a1a1aa">web</tspan>    <tspan fill="#71717a">=</tspan> <tspan fill="#38bdf8">"https://kaifansari.me"</tspan>
     </text>
-    <rect x="408" y="361" width="6" height="12" rx="1" fill="#38bdf8">
+    <rect x="408" y="428" width="6" height="12" rx="1" fill="#38bdf8">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.05s" repeatCount="indefinite" />
     </rect>
 
-    <rect x="448" y="204" width="404" height="184" rx="12" fill="#111114" fill-opacity="0.95" stroke="url(#cardBorder)" stroke-width="1" />
-    <text x="466" y="225" fill="#a1a1aa" font-size="11" font-weight="600" letter-spacing="1.4" class="mono">CORE ARCHITECTURE</text>
-    <rect x="816" y="218" width="2.5" height="8" rx="1.2" fill="#38bdf8">
-      <animate attributeName="y" values="222;215;222" dur="1.3s" repeatCount="indefinite" />
+    <rect x="448" y="256" width="404" height="204" rx="12" fill="#111114" fill-opacity="0.95" stroke="url(#cardBorder)" stroke-width="1" />
+    <text x="466" y="276.5" fill="#e4e4e7" font-size="10.8" font-weight="600" letter-spacing="1.4" class="mono">CORE ARCHITECTURE</text>
+    <rect x="810" y="270" width="2.5" height="8" rx="1.2" fill="#38bdf8">
+      <animate attributeName="y" values="274;267;274" dur="1.3s" repeatCount="indefinite" />
       <animate attributeName="height" values="4;11;4" dur="1.3s" repeatCount="indefinite" />
     </rect>
-    <rect x="822" y="215" width="2.5" height="11" rx="1.2" fill="#818cf8">
-      <animate attributeName="y" values="215;223;215" dur="1.05s" repeatCount="indefinite" />
+    <rect x="816" y="267" width="2.5" height="11" rx="1.2" fill="#818cf8">
+      <animate attributeName="y" values="267;275;267" dur="1.05s" repeatCount="indefinite" />
       <animate attributeName="height" values="11;3;11" dur="1.05s" repeatCount="indefinite" />
     </rect>
-    <rect x="828" y="220" width="2.5" height="6" rx="1.2" fill="#34d399">
-      <animate attributeName="y" values="220;215;223;220" dur="1.55s" repeatCount="indefinite" />
-      <animate attributeName="height" values="6;11;3;6" dur="1.55s" repeatCount="indefinite" />
+    <rect x="822" y="272" width="2.5" height="6" rx="1.2" fill="#c084fc">
+      <animate attributeName="y" values="272;267;275;272" dur="1.45s" repeatCount="indefinite" />
+      <animate attributeName="height" values="6;11;3;6" dur="1.45s" repeatCount="indefinite" />
     </rect>
-    <line x1="448" y1="238" x2="852" y2="238" stroke="#1f1f23" stroke-width="1" />
+    <rect x="828" y="269" width="2.5" height="9" rx="1.2" fill="#34d399">
+      <animate attributeName="y" values="275;268;275" dur="1.2s" repeatCount="indefinite" />
+      <animate attributeName="height" values="3;10;3" dur="1.2s" repeatCount="indefinite" />
+    </rect>
+    <line x1="448" y1="290" x2="852" y2="290" stroke="#1f1f23" stroke-width="1" />
 
-    <rect x="466" y="252" width="3" height="28" rx="1.5" fill="#38bdf8">
+    <rect x="462" y="302" width="376" height="44" rx="8" fill="#16161a" stroke="#222228" stroke-width="1" />
+    <rect x="470" y="310" width="3" height="28" rx="1.5" fill="#38bdf8">
       <animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="0s" repeatCount="indefinite" />
     </rect>
-    <text x="480" y="263" fill="#f4f4f5" font-size="13" font-weight="600" class="sans">Autonomous Agent Runtimes</text>
-    <text x="480" y="279" fill="#a1a1aa" font-size="11.5" class="sans">Multi-brain routing, ReAct loops, voice &amp; HITL safety</text>
+    <text x="482" y="321" fill="#f4f4f5" font-size="12.5" font-weight="600" class="sans">Autonomous Agent Runtimes</text>
+    <rect x="780" y="310" width="48" height="16" rx="4" fill="#0c2633" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="0.8" />
+    <text x="804" y="321" text-anchor="middle" fill="#38bdf8" font-size="8.5" font-weight="600" letter-spacing="0.8" class="mono">REACT</text>
+    <text x="482" y="337" fill="#a1a1aa" font-size="11" class="sans">Multi-brain routing, parallel loops, voice &amp; HITL</text>
 
-    <rect x="466" y="297" width="3" height="28" rx="1.5" fill="#818cf8">
+    <rect x="462" y="354" width="376" height="44" rx="8" fill="#16161a" stroke="#222228" stroke-width="1" />
+    <rect x="470" y="362" width="3" height="28" rx="1.5" fill="#818cf8">
       <animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="1.2s" repeatCount="indefinite" />
     </rect>
-    <text x="480" y="308" fill="#f4f4f5" font-size="13" font-weight="600" class="sans">Memory &amp; Stealth Automation</text>
-    <text x="480" y="324" fill="#a1a1aa" font-size="11.5" class="sans">Episodic graph memory, RAG, Win32 &amp; Playwright</text>
+    <text x="482" y="373" fill="#f4f4f5" font-size="12.5" font-weight="600" class="sans">Memory &amp; Stealth Automation</text>
+    <rect x="780" y="362" width="48" height="16" rx="4" fill="#1d1b3a" stroke="#818cf8" stroke-opacity="0.35" stroke-width="0.8" />
+    <text x="804" y="373" text-anchor="middle" fill="#818cf8" font-size="8.5" font-weight="600" letter-spacing="0.8" class="mono">WIN32</text>
+    <text x="482" y="389" fill="#a1a1aa" font-size="11" class="sans">Episodic graph memory, RAG &amp; Playwright engines</text>
 
-    <rect x="466" y="342" width="3" height="28" rx="1.5" fill="#34d399">
+    <rect x="462" y="406" width="376" height="44" rx="8" fill="#16161a" stroke="#222228" stroke-width="1" />
+    <rect x="470" y="414" width="3" height="28" rx="1.5" fill="#34d399">
       <animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="2.4s" repeatCount="indefinite" />
     </rect>
-    <text x="480" y="353" fill="#f4f4f5" font-size="13" font-weight="600" class="sans">Zero-Dependency Web Systems</text>
-    <text x="480" y="369" fill="#a1a1aa" font-size="11.5" class="sans">Vanilla JS, Shadow DOM, Pyodide &amp; sub-second UI</text>
+    <text x="482" y="425" fill="#f4f4f5" font-size="12.5" font-weight="600" class="sans">Zero-Dependency Web Systems</text>
+    <rect x="774" y="414" width="54" height="16" rx="4" fill="#0a2920" stroke="#34d399" stroke-opacity="0.35" stroke-width="0.8" />
+    <text x="801" y="425" text-anchor="middle" fill="#34d399" font-size="8.5" font-weight="600" letter-spacing="0.8" class="mono">NATIVE</text>
+    <text x="482" y="441" fill="#a1a1aa" font-size="11" class="sans">Vanilla JS, Shadow DOM, Pyodide &amp; dark systems</text>
 
-    <rect x="28" y="404" width="824" height="120" rx="12" fill="#111114" fill-opacity="0.95" stroke="url(#cardBorder)" stroke-width="1" />
+    <rect x="28" y="476" width="824" height="120" rx="12" fill="#111114" fill-opacity="0.95" stroke="url(#cardBorder)" stroke-width="1" />
 
-    <line x1="303" y1="420" x2="303" y2="508" stroke="#1f1f23" stroke-width="1" />
-    <line x1="577" y1="420" x2="577" y2="508" stroke="#1f1f23" stroke-width="1" />
+    <line x1="303" y1="492" x2="303" y2="580" stroke="#1f1f23" stroke-width="1" />
+    <line x1="577" y1="492" x2="577" y2="580" stroke="#1f1f23" stroke-width="1" />
 
-    <text x="46" y="428" fill="#71717a" font-size="10" font-weight="600" letter-spacing="1.4" class="mono">LANGUAGES &amp; CORE</text>
-    <rect x="46" y="440" width="70" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="81" y="457" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Python</text>
-    <rect x="122" y="440" width="88" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="166" y="457" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">JavaScript</text>
-    <rect x="216" y="440" width="70" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="251" y="457" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">C++</text>
+    <circle cx="50" cy="497" r="2.5" fill="#38bdf8" />
+    <text x="59" y="500" fill="#a1a1aa" font-size="9.8" font-weight="600" letter-spacing="1.4" class="mono">LANGUAGES &amp; CORE</text>
+    <rect x="46" y="512" width="70" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="81" y="529" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Python</text>
+    <rect x="122" y="512" width="88" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="166" y="529" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">JavaScript</text>
+    <rect x="216" y="512" width="70" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="251" y="529" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">C++</text>
 
-    <rect x="46" y="474" width="86" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="89" y="491" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">TypeScript</text>
-    <rect x="138" y="474" width="72" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="174" y="491" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Tailwind</text>
-    <rect x="216" y="474" width="70" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="251" y="491" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">HTML/CSS</text>
+    <rect x="46" y="546" width="86" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="89" y="563" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">TypeScript</text>
+    <rect x="138" y="546" width="72" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="174" y="563" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Tailwind</text>
+    <rect x="216" y="546" width="70" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="251" y="563" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">HTML/CSS</text>
 
-    <text x="321" y="428" fill="#71717a" font-size="10" font-weight="600" letter-spacing="1.4" class="mono">AI &amp; AGENT LAYER</text>
-    <rect x="321" y="440" width="68" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="355" y="457" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Gemini</text>
-    <rect x="395" y="440" width="76" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="433" y="457" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Groq LPU</text>
-    <rect x="477" y="440" width="84" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="519" y="457" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">OpenRouter</text>
+    <circle cx="325" cy="497" r="2.5" fill="#818cf8" />
+    <text x="334" y="500" fill="#a1a1aa" font-size="9.8" font-weight="600" letter-spacing="1.4" class="mono">AI &amp; AGENT LAYER</text>
+    <rect x="321" y="512" width="68" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="355" y="529" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Gemini</text>
+    <rect x="395" y="512" width="76" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="433" y="529" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Groq LPU</text>
+    <rect x="477" y="512" width="84" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="519" y="529" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">OpenRouter</text>
 
-    <rect x="321" y="474" width="76" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="359" y="491" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Pinecone</text>
-    <rect x="403" y="474" width="78" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="442" y="491" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">ChromaDB</text>
-    <rect x="487" y="474" width="74" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="524" y="491" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Deepgram</text>
+    <rect x="321" y="546" width="76" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="359" y="563" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Pinecone</text>
+    <rect x="403" y="546" width="78" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="442" y="563" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">ChromaDB</text>
+    <rect x="487" y="546" width="74" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="524" y="563" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Deepgram</text>
 
-    <text x="595" y="428" fill="#71717a" font-size="10" font-weight="600" letter-spacing="1.4" class="mono">SYSTEMS &amp; INFRA</text>
-    <rect x="595" y="440" width="72" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="631" y="457" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">FastAPI</text>
-    <rect x="673" y="440" width="88" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="717" y="457" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Playwright</text>
-    <rect x="767" y="440" width="68" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="801" y="457" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">PyQt5</text>
+    <circle cx="599" cy="497" r="2.5" fill="#34d399" />
+    <text x="608" y="500" fill="#a1a1aa" font-size="9.8" font-weight="600" letter-spacing="1.4" class="mono">SYSTEMS &amp; INFRA</text>
+    <rect x="595" y="512" width="72" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="631" y="529" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">FastAPI</text>
+    <rect x="673" y="512" width="88" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="717" y="529" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Playwright</text>
+    <rect x="767" y="512" width="68" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="801" y="529" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">PyQt5</text>
 
-    <rect x="595" y="474" width="80" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="635" y="491" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Win32 API</text>
-    <rect x="681" y="474" width="74" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="718" y="491" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Firebase</text>
-    <rect x="761" y="474" width="74" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
-    <text x="798" y="491" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Backblaze</text>
-
-    <line x1="28" y1="540" x2="852" y2="540" stroke="#27272a" stroke-width="1" />
-    <text x="28" y="563" fill="#71717a" font-size="10.5" letter-spacing="0.9" class="mono">
-      LINKEDIN · X · INSTAGRAM · GITHUB<tspan fill="#3f3f46">  /  </tspan><tspan fill="#e4e4e7">@thekaifansari01</tspan>
-    </text>
-    <text x="852" y="563" text-anchor="end" fill="#a1a1aa" font-size="10.5" letter-spacing="0.3" class="mono">
-      kaif.ansari.global@gmail.com<tspan fill="#3f3f46">  ·  </tspan><tspan fill="#38bdf8">OPEN KAIFANSARI.ME</tspan>
-    </text>
+    <rect x="595" y="546" width="80" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="635" y="563" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Win32 API</text>
+    <rect x="681" y="546" width="74" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="718" y="563" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Firebase</text>
+    <rect x="761" y="546" width="74" height="26" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1" />
+    <text x="798" y="563" text-anchor="middle" fill="#e4e4e7" font-size="10.8" class="mono">Backblaze</text>
   </g>
 
-  <rect x="1" y="1" width="878" height="578" rx="18" stroke="url(#outerBorder)" stroke-width="1.5" />
+  <rect x="1" y="1" width="878" height="618" rx="18" stroke="url(#outerBorder)" stroke-width="1.5" />
 </svg>
